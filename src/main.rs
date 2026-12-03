@@ -29,6 +29,7 @@ fn main() {
         (1, 2) => days2026::day01::part2(&input),
         (2, 1) => days2026::day02::part1(&input),
         (2, 2) => days2026::day02::part2(&input),
+        
 
         _ => {
             println!("Solution not implemented");
