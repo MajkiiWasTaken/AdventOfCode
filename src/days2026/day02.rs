@@ -1,6 +1,8 @@
 // Advent of code day 2
 // https://adventofcode.com/2026/day/2
 
+// Solution by: Michal Švrček
+
 pub fn part1(input: &str) -> u64 {
     let colors = ['r', 'o', 'y', 'g', 'b', 'v'];
 

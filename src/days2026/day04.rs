@@ -1,6 +1,8 @@
 // Advent of Code day 4
 // https://adventofcode.com/2026/day/4
 
+// Solution by: Michal Švrček
+
 use std::vec;
 
 pub fn part1(input: &str) -> u64 {

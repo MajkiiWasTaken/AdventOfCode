@@ -1,6 +1,8 @@
 // Advent of code day 1
 // https://adventofcode.com/2026/day/1
 
+// Solution by: Michal Švrček
+
 use std::collections::HashMap;
 
 // top 3 ids with the most occurences

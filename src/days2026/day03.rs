@@ -1,6 +1,8 @@
 // Advent of code day 3
 // https://adventofcode.com/2026/day/3
 
+// Solution by: Michal Švrček
+
 use std::collections::HashSet;
 
 pub fn part1(input: &str) -> u64 {

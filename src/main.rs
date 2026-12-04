@@ -41,6 +41,14 @@ fn main() {
         // (7, 2) => days2026::day07::part2(&input),
         // (8, 1) => days2026::day08::part1(&input),
         // (8, 2) => days2026::day08::part2(&input),
+        // (9, 1) => days2026::day05::part1(&input),
+        // (9, 2) => days2026::day05::part2(&input),
+        // (10, 1) => days2026::day06::part1(&input),
+        // (10, 2) => days2026::day06::part2(&input),
+        // (11, 1) => days2026::day07::part1(&input),
+        // (11, 2) => days2026::day07::part2(&input),
+        // (12, 1) => days2026::day08::part1(&input),
+        // (12, 2) => days2026::day08::part2(&input),
 
         _ => {
             println!("Solution not implemented");
