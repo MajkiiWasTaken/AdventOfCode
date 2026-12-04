@@ -1,4 +1,4 @@
-// Advent of code day 3
+// Advent of code: day 3, 2026
 // https://adventofcode.com/2026/day/3
 
 // Solution by: Michal Švrček

@@ -1,4 +1,4 @@
-// Advent of code day 1
+// Advent of code: day 1, 2026
 // https://adventofcode.com/2026/day/1
 
 // Solution by: Michal Švrček
@@ -63,7 +63,7 @@ mod tests {
 
     #[test]
     fn test_part1() {
-        let input = include_str!("../../inputs/day01.txt");
+        let input = include_str!("../../inputs/2026/day01.txt");
 
         assert_eq!(part1(input), 186276);
     }

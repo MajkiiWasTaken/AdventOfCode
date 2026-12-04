@@ -1,60 +1,51 @@
-mod days2026;
-
 use std::env;
 use std::fs;
+use std::time::Instant;
+
+include!(concat!(env!("OUT_DIR"), "/solutions.rs"));
 
 fn main() {
-    let day: u32 = env::args()
-        .nth(1)
+    let args: Vec<String> = env::args().collect();
+
+    let year: u32 = args
+        .get(1)
+        .expect("Specify year")
+        .parse()
+        .expect("Invalid year");
+
+    let day: u32 = args
+        .get(2)
         .expect("Specify day")
         .parse()
         .expect("Invalid day");
 
-    let part: u32 = env::args()
-        .nth(2)
-        .unwrap_or_else(|| "1".to_string())
-        .parse()
-        .expect("Invalid part");
+    let part: u32 = args
+        .get(3)
+        .map(|value| value.parse().expect("Invalid part"))
+        .unwrap_or(1);
+
+    assert!(year >= 2015, "Invalid year");
+    assert!((1..=25).contains(&day), "Invalid day");
+    assert!((1..=2).contains(&part), "Invalid part");
 
     let input = fs::read_to_string(
-        format!("inputs/day{:02}.txt", day)
+        format!("inputs/{}/day{:02}.txt", year, day)
     )
     .expect("Input file not found");
 
-    println!("Advent of Code 2026");
+    println!("Advent of Code {}", year);
     println!("Day {:02} | Part {}", day, part);
+    println!();
 
-    let result = match (day, part) {
-        (1, 1) => days2026::day01::part1(&input),
-        (1, 2) => days2026::day01::part2(&input),
-        (2, 1) => days2026::day02::part1(&input),
-        (2, 2) => days2026::day02::part2(&input),
-        (3, 1) => days2026::day03::part1(&input),
-        (3, 2) => days2026::day03::part2(&input),
-        (4, 1) => days2026::day04::part1(&input),
-        (4, 2) => days2026::day04::part2(&input),
-        // (5, 1) => days2026::day05::part1(&input),
-        // (5, 2) => days2026::day05::part2(&input),
-        // (6, 1) => days2026::day06::part1(&input),
-        // (6, 2) => days2026::day06::part2(&input),
-        // (7, 1) => days2026::day07::part1(&input),
-        // (7, 2) => days2026::day07::part2(&input),
-        // (8, 1) => days2026::day08::part1(&input),
-        // (8, 2) => days2026::day08::part2(&input),
-        // (9, 1) => days2026::day05::part1(&input),
-        // (9, 2) => days2026::day05::part2(&input),
-        // (10, 1) => days2026::day06::part1(&input),
-        // (10, 2) => days2026::day06::part2(&input),
-        // (11, 1) => days2026::day07::part1(&input),
-        // (11, 2) => days2026::day07::part2(&input),
-        // (12, 1) => days2026::day08::part1(&input),
-        // (12, 2) => days2026::day08::part2(&input),
+    let start = Instant::now();
 
-        _ => {
-            println!("Solution not implemented");
-            return;
+    match solve(year, day, part, &input) {
+        Some(result) => {
+            println!("Result: {}", result);
+            println!("Elapsed: {:?}", start.elapsed());
         }
-    };
-
-    println!("Result: {}", result);
+        None => {
+            println!("Solution not implemented");
+        }
+    }
 }

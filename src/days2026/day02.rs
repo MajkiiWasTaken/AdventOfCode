@@ -1,4 +1,4 @@
-// Advent of code day 2
+// Advent of code: day 2, 2026
 // https://adventofcode.com/2026/day/2
 
 // Solution by: Michal Švrček
