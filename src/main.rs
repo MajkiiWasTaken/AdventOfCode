@@ -28,10 +28,8 @@ fn main() {
     assert!((1..=25).contains(&day), "Invalid day");
     assert!((1..=2).contains(&part), "Invalid part");
 
-    let input = fs::read_to_string(
-        format!("inputs/{}/day{:02}.txt", year, day)
-    )
-    .expect("Input file not found");
+    let input = fs::read_to_string(format!("inputs/{}/day{:02}.txt", year, day))
+        .expect("Input file not found");
 
     println!("Advent of Code {}", year);
     println!("Day {:02} | Part {}", day, part);

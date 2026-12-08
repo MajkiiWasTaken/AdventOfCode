@@ -6,9 +6,7 @@ fn main() {
     println!("cargo:rerun-if-changed=src");
 
     let out_dir = PathBuf::from(env::var("OUT_DIR").unwrap());
-    let manifest_dir = PathBuf::from(
-        env::var("CARGO_MANIFEST_DIR").unwrap()
-    );
+    let manifest_dir = PathBuf::from(env::var("CARGO_MANIFEST_DIR").unwrap());
 
     let src_dir = manifest_dir.join("src");
 
@@ -41,10 +39,7 @@ fn main() {
             let file = file.unwrap();
             let file_path = file.path();
 
-            let Some(file_name) = file_path
-                .file_name()
-                .and_then(|name| name.to_str())
-            else {
+            let Some(file_name) = file_path.file_name().and_then(|name| name.to_str()) else {
                 continue;
             };
 
@@ -62,10 +57,7 @@ fn main() {
 
             let module = format!("year{}_day{:02}", year, day);
 
-            modules.push_str(&format!(
-                "#[path = {:?}]\nmod {};\n",
-                file_path, module
-            ));
+            modules.push_str(&format!("#[path = {:?}]\nmod {};\n", file_path, module));
 
             registry.push_str(&format!(
                 "({}, {}, 1) => Some({}::part1(input).to_string()),\n",
@@ -95,13 +87,8 @@ fn main() {
             }}
         }}
         ",
-        modules,
-        registry
+        modules, registry
     );
 
-    fs::write(
-        out_dir.join("solutions.rs"),
-        generated
-    )
-    .unwrap();
+    fs::write(out_dir.join("solutions.rs"), generated).unwrap();
 }
