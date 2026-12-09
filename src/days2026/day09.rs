@@ -3,11 +3,6 @@
 
 // Solution by: Michal Švrček
 
-// Advent of Code: Day 9, 2026
-// https://adventofcode.com/2026/day/9
-
-// Solution by: Michal Švrček
-
 const UP: u8 = 1;
 const RIGHT: u8 = 2;
 const DOWN: u8 = 4;
