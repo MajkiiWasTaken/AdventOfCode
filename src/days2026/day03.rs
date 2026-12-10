@@ -2,6 +2,8 @@
 // https://adventofcode.com/2026/day/3
 
 // Solution by: Michal Švrček
+// Part 1: Brute Force Square Detection
+// Part 2: Computational Geometry and Vector Rotation
 
 use std::collections::HashSet;
 

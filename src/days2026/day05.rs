@@ -2,11 +2,7 @@
 // https://adventofcode.com/2026/day/5
 
 // Solution by: Michal Švrček
-
-// Advent of Code: Day 5, 2026
-// https://adventofcode.com/2026/day/5
-
-// Solution by: Michal Švrček
+// Algorithm used: Breadth-First Search (BFS)
 
 use std::collections::HashSet;
 

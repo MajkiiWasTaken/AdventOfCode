@@ -2,6 +2,7 @@
 // https://adventofcode.com/2026/day/1
 
 // Solution by: Michal Švrček
+// Algorithm used: Frequency Counting and Sorting
 
 use std::collections::HashMap;
 

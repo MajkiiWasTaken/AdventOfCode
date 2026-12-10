@@ -2,6 +2,8 @@
 // https://adventofcode.com/2026/day/8
 
 // Solution by: Michal Švrček
+// Part 1: Iterative String Expansion
+// Part 2: Binary Search and Reverse Index Mapping
 
 pub fn part1(input: &str) -> String {
     let mut lines = input.lines();

@@ -2,6 +2,8 @@
 // https://adventofcode.com/2026/day/6
 
 // Solution by: Michal Švrček
+// Part 1: Breadth-First Search (BFS)
+// Part 2: BFS and Geometric Transformations
 
 use std::collections::{HashMap, HashSet, VecDeque};
 

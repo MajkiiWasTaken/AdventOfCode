@@ -2,6 +2,8 @@
 // https://adventofcode.com/2026/day/2
 
 // Solution by: Michal Švrček
+// Part 1: Modular Arithmetic
+// Part 2: Greedy Algorithm
 
 pub fn part1(input: &str) -> u64 {
     let colors = ['r', 'o', 'y', 'g', 'b', 'v'];
