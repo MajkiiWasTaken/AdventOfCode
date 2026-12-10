@@ -2,6 +2,7 @@
 // https://adventofcode.com/2026/day/9
 
 // Solution by: Michal Švrček
+
 // Part 1: Constraint Propagation
 // Part 2: Backtracking with Constraint Propagation and DFS
 

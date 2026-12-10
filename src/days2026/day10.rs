@@ -2,6 +2,7 @@
 // https://adventofcode.com/2026/day/10
 
 // Solution by: Michal Švrček
+
 // Part 1: Breadth-First Search (BFS)
 // Part 2: A* Search
 

@@ -2,6 +2,7 @@
 // https://adventofcode.com/2026/day/5
 
 // Solution by: Michal Švrček
+
 // Algorithm used: Breadth-First Search (BFS)
 
 use std::collections::HashSet;

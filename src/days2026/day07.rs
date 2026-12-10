@@ -2,6 +2,7 @@
 // https://adventofcode.com/2026/day/7
 
 // Solution by: Michal Švrček
+
 // Part 1: Recursive Dependency Resolution with Memoization
 // Part 2: Sparse Gaussian Elimination
 

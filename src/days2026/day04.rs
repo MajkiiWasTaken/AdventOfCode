@@ -2,6 +2,7 @@
 // https://adventofcode.com/2026/day/4
 
 // Solution by: Michal Švrček
+
 // Algorithm used: Brute Force Period Detection
 
 use std::vec;
