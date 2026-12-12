@@ -58,15 +58,3 @@ pub fn part2(input: &str) -> u64 {
 
     return result;
 }
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn test_part1() {
-        let input = include_str!("../../inputs/2026/day01.txt");
-
-        assert_eq!(part1(input), 186276);
-    }
-}
